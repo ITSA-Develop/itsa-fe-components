@@ -1,7 +1,6 @@
 import React from 'react';
 import * as Icons from '@/assets/icons';
-import { DynamicIcon, iconNames as lucideIconNames, type IconName as LucideIconName } from 'lucide-react/dynamic';
-import { Folder } from 'lucide-react';
+import { FolderFallback, LucideIcon } from '@/helpers/lucideIcon';
 
 export type IconName = keyof typeof Icons;
 
@@ -14,9 +13,6 @@ interface GetIconOptions {
 	size?: number | string;
 }
 
-const isLucideIconName = (name: string): name is LucideIconName =>
-	(lucideIconNames as readonly string[]).includes(name);
-
 const toLucideSize = (size?: number | string) => {
 	if (typeof size === 'number') return size;
 	if (typeof size === 'string' && size.endsWith('px')) {
@@ -26,22 +22,12 @@ const toLucideSize = (size?: number | string) => {
 	return 16;
 };
 
-const renderLucideIcon = (name: LucideIconName, size?: number | string) => (
-	<DynamicIcon
-		name={name}
-		size={toLucideSize(size)}
-		strokeWidth={1.75}
-		fallback={() => <Folder size={toLucideSize(size)} strokeWidth={1.75} />}
-	/>
-);
-
-const renderDefaultIcon = (size?: number | string) => <Folder size={toLucideSize(size)} strokeWidth={1.75} />;
-
 export const getIconByName = (name: string | null | undefined, options: GetIconOptions = {}) => {
 	const { className, style, size } = options;
-	const iconsMap = Icons as unknown as Record<string, React.ComponentType<any>>;
-	const IconComponent = name ? iconsMap[name] : undefined;
-	const lucideName = name && isLucideIconName(name) ? name : undefined;
+	const iconsMap = Icons as unknown as Record<string, React.ComponentType | undefined>;
+	const hasName = name !== undefined && name !== null && name.length > 0;
+	const IconComponent = hasName && Object.hasOwn(iconsMap, name) ? iconsMap[name] : undefined;
+	const lucideSize = toLucideSize(size);
 
 	const normalizeSize = (value?: number | string) => {
 		if (value === undefined || value === null) return undefined;
@@ -57,22 +43,23 @@ export const getIconByName = (name: string | null | undefined, options: GetIconO
 		...style,
 	};
 
+	let content: React.ReactNode = <FolderFallback size={lucideSize} />;
+	if (IconComponent !== undefined) {
+		content = <IconComponent />;
+	} else if (hasName) {
+		content = <LucideIcon name={name} size={lucideSize} />;
+	}
+
 	return (
 		<span className={className} style={wrapperStyle}>
-			{lucideName ? (
-				renderLucideIcon(lucideName, size)
-			) : IconComponent ? (
-				<IconComponent />
-			) : (
-				renderDefaultIcon(size)
-			)}
+			{content}
 		</span>
 	);
 };
 
-export const resolveIconComponent = (name: string | null | undefined): React.ComponentType<any> | null => {
-	const iconsMap = Icons as unknown as Record<string, React.ComponentType<any>>;
-	return name ? iconsMap[name] ?? null : null;
+export const resolveIconComponent = (name: string | null | undefined): React.ComponentType | null => {
+	const iconsMap = Icons as unknown as Record<string, React.ComponentType | undefined>;
+	if (name === undefined || name === null || name.length === 0) return null;
+	if (Object.hasOwn(iconsMap, name) === false) return null;
+	return iconsMap[name] ?? null;
 };
-
-

@@ -93,8 +93,6 @@ export const MenuItems = ({
     }
   }
 
-  console.log('menuItems =>',menuItems);
-
   return <div className="flex max-h-[70dvh] flex-col gap-2 overflow-auto">
     <Menu
       mode={"inline"}
