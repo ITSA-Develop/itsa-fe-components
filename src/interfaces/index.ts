@@ -12,6 +12,7 @@ export interface IAgency {
 export interface ISubAgency {
 	id: number;
 	name: string;
+	code: string;
 	modules: IModule[];
 }
 

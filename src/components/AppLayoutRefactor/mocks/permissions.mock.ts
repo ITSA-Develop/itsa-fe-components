@@ -8,6 +8,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 			subAgencies: [
 				{
 					id: 3,
+					code: 'CUENCA-MATRIZ',
 					name: 'MATRIZ',
 					modules: [
 						{
@@ -794,6 +795,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 				{
 					id: 1,
 					name: 'CAPULISPAMBA',
+					code: 'CAPULISPAMBA',
 					modules: [
 						{
 							id: 30,

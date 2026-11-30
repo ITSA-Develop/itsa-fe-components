@@ -16,6 +16,7 @@ const createAgency = (id: number, subAgencyId: number, moduleId: number, submodu
 		{
 			id: subAgencyId,
 			name: `SubAgency ${subAgencyId}`,
+			code: `SubAgency ${subAgencyId}`,
 			modules: [
 				{
 					id: moduleId,
