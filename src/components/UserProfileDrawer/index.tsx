@@ -97,7 +97,7 @@ export const UserProfileDrawer = ({
 					<Divider className="my-2" />
 
 					<div className="flex flex-col gap-3">
-						<h3 className="text-base font-medium text-gray-700 m-0">Roles Asignadossss</h3>
+						<h3 className="text-base font-medium text-gray-700 m-0">Roles Asignados</h3>
 
 						<div className="flex flex-wrap gap-2">
 							{userInformation?.roles && userInformation.roles.length > 0 ? (
