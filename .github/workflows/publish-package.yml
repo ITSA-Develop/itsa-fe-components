@@ -1,39 +1,39 @@
 name: Publish package
 
 on:
-	push:
-		tags:
-			- 'v*'
-	workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
 
 permissions:
-	contents: read
-	packages: write
+  contents: read
+  packages: write
 
 jobs:
-	publish:
-		runs-on: ubuntu-latest
+  publish:
+    runs-on: ubuntu-latest
 
-		steps:
-			- name: Checkout
-				uses: actions/checkout@v4
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
 
-			- name: Setup Node.js
-				uses: actions/setup-node@v4
-				with:
-					node-version: 22
-					registry-url: https://npm.pkg.github.com/
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: https://npm.pkg.github.com/
 
-			- name: Enable Corepack
-				run: corepack enable
+      - name: Enable Corepack
+        run: corepack enable
 
-			- name: Install dependencies
-				run: yarn install --frozen-lockfile
+      - name: Install dependencies
+        run: yarn install --frozen-lockfile
 
-			- name: Build package
-				run: yarn build
+      - name: Build package
+        run: yarn build
 
-			- name: Publish package
-				run: npm publish
-				env:
-					NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish package
+        run: npm publish
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
