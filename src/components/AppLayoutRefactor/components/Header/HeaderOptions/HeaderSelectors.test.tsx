@@ -58,6 +58,7 @@ const agency: IAgency = {
 		{
 			id: 10,
 			name: 'SubAgency 10',
+			code: 'CUENCA-MATRIZ',
 			modules: [
 				{
 					id: 100,
@@ -76,6 +77,7 @@ const agency: IAgency = {
 		{
 			id: 11,
 			name: 'SubAgency 11',
+			code: 'CAPULISPAMBA',
 			modules: [
 				{
 					id: 110,

@@ -1,9 +1,11 @@
 import { Select } from 'antd';
-import { DynamicIcon, iconNames, type IconName } from 'lucide-react/dynamic';
+import type { IconName } from 'lucide-react/dynamic';
 import { memo, useId, useMemo, useState } from 'react';
 import { Control, Controller, FieldValues, Path, type RefCallBack } from 'react-hook-form';
 import { FormLabel } from '@/components/FormLabel';
 import { FormLabelError } from '@/components/FormLabelError';
+import { useLucideIconNames } from '@/helpers/lucideCatalog';
+import { LucideIcon } from '@/helpers/lucideIcon';
 
 const MAX_RESULTS = 48;
 
@@ -60,18 +62,13 @@ const FEATURED_ICON_NAMES = [
 
 const featuredIconNames: readonly IconName[] = FEATURED_ICON_NAMES;
 
-const isLucideIconName = (value: unknown): value is IconName =>
-	typeof value === 'string' && (iconNames as readonly string[]).includes(value);
+const isLucideIconName = (value: unknown, names: readonly string[] | null): value is IconName =>
+	typeof value === 'string' && (names === null || names.includes(value));
 
-const LucideIconLabel = ({ name, size = 18 }: { name: IconName; size?: number }) => (
+const LucideIconLabel = ({ name, size = 18 }: { name: string; size?: number }) => (
 	<span className="flex min-w-0 items-center gap-2">
 		<span className="flex h-5 w-5 shrink-0 items-center justify-center text-gray-700">
-			<DynamicIcon
-				name={name}
-				size={size}
-				strokeWidth={1.75}
-				fallback={() => <span className="block h-4 w-4 rounded-sm bg-gray-200" />}
-			/>
+			<LucideIcon name={name} size={size} />
 		</span>
 		<span className="truncate" title={name}>
 			{name}
@@ -112,18 +109,20 @@ const FormIconSelectorField = ({
 	disabled: boolean;
 }) => {
 	const [query, setQuery] = useState('');
+	const iconNames = useLucideIconNames();
 
 	const { visibleNames, matchCount } = useMemo(() => {
 		const normalized = query.trim().toLowerCase();
+		const catalog = iconNames ?? featuredIconNames;
 
-		if (!normalized) {
+		if (normalized.length === 0) {
 			return {
 				visibleNames: featuredIconNames,
-				matchCount: iconNames.length,
+				matchCount: catalog.length,
 			};
 		}
 
-		const matches = iconNames.filter(name => name.includes(normalized));
+		const matches = catalog.filter(name => name.includes(normalized));
 		matches.sort((left, right) => {
 			const leftStarts = left.startsWith(normalized) ? 0 : 1;
 			const rightStarts = right.startsWith(normalized) ? 0 : 1;
@@ -135,21 +134,23 @@ const FormIconSelectorField = ({
 			visibleNames: matches.slice(0, MAX_RESULTS),
 			matchCount: matches.length,
 		};
-	}, [query]);
+	}, [iconNames, query]);
 
 	const options = useMemo(
 		() => visibleNames.map(name => ({ label: name, value: name })),
 		[visibleNames],
 	);
 
-	const selectedName = isLucideIconName(fieldValue) ? fieldValue : undefined;
+	const selectedName = isLucideIconName(fieldValue, iconNames) ? fieldValue : undefined;
 
 	const resultHint =
-		query.trim().length === 0
-			? `Iconos frecuentes. Escriba para buscar entre ${matchCount} iconos.`
-			: matchCount === 0
-				? 'No hay iconos con ese nombre.'
-				: `Mostrando ${visibleNames.length} de ${matchCount}.`;
+		iconNames === null
+			? 'Cargando iconos...'
+			: query.trim().length === 0
+				? `Iconos frecuentes. Escriba para buscar entre ${matchCount} iconos.`
+				: matchCount === 0
+					? 'No hay iconos con ese nombre.'
+					: `Mostrando ${visibleNames.length} de ${matchCount}.`;
 
 	return (
 		<Select
@@ -170,9 +171,9 @@ const FormIconSelectorField = ({
 			searchValue={query}
 			filterOption={false}
 			notFoundContent="No hay iconos con ese nombre."
-			optionRender={option => <LucideIconLabel name={option.value as IconName} />}
+			optionRender={option => <LucideIconLabel name={String(option.value)} />}
 			labelRender={({ value }) =>
-				isLucideIconName(value) ? <LucideIconLabel name={value} size={16} /> : null
+				isLucideIconName(value, iconNames) ? <LucideIconLabel name={value} size={16} /> : null
 			}
 			popupRender={menu => (
 				<div>
