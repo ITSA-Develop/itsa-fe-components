@@ -14,7 +14,7 @@ Publicar la version en NPM
 
 npm publish --access public
 
-Este paquete contiene componentes de interfaz de usuario reutilizables y personalizables para aplicaciones web basadas en React. Está diseñado para mejorar la productividad y facilitar la implementación de componentes comunes en proyectos que utilizan React y TypeScript.
+Este paquete contiene componentes de interfaz de usuario reutilizables y personalizables para aplicaciones web basadas en React.
 
 ## Características
 
@@ -46,7 +46,7 @@ Para instalar este paquete, puedes usar yarn:
 ### Instalación de la version publica
 
 ```bash
-yarn add @ITSA-Nucleo/itsa-fe-components
+yarn add @itsa-develop/itsa-fe-components@latest
 ```
 
 ### Instalación de la version local
@@ -57,7 +57,7 @@ Para instalar la versión local del paquete se debera generar el paquete con el 
 yarn create-package
 ```
 
-esto creara un tgz con el nombre y la version del paquete segun este en el package json en la raiz del proyecto. Es importante que sepas que si cambias algo y generas uno nuevo deberas actualizar el nombre/version, la recomendación es, para tener un control visual entendible, es aumentar alfabeticamente, pro ejemplo:
+esto creara un tgz con el nombre y la version del paquete segun este en el package json en la raiz del proyecto. Es importante que sepas que si cambias algo y generas uno nuevo deberas actualizar el nombre/version, la recomendación es, para tener un control visual entendible, es aumentar alfabeticamente, por ejemplo:
 
 paquete generado:
 
@@ -102,6 +102,7 @@ menos de 85%: Puede ser preocupante, hay áreas sin tests que podrían esconder 
 `bash yarn clean`: Elimina los archivos generados en la carpeta dist.
 
 Scripts de construcción
+
 `bash yarn build`: Construye el paquete final, ejecutando los pasos de compilación, optimización de estilos y pruebas.
 
 `bash yarn build-tailwind`: Compila el archivo CSS de Tailwind.
