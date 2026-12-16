@@ -14,12 +14,12 @@ export const PERMISSIONS_MOCK: IPermissions = {
 						{
 							id: 30,
 							name: 'LINEA PARA EL HOGAR',
-							icon: 'LphOutlineIcon',
+							icon: 'MenuIcon',
 							submodules: [
 								{
 									id: 43,
 									name: 'MANTENIMIENTOS',
-									icon: 'SettingsIcon',
+									icon: 'MenuIcon',
 									groups: [],
 									programs: [
 										{
@@ -28,7 +28,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'GESTIÓN DE CLIENTES',
 											root: true,
 											path: 'wholesale/customers-management',
-											icon: 'UserRoundedSquareIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 243,
@@ -36,7 +36,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'PROMOCIONES',
 											root: true,
 											path: 'wholesale/promotions',
-											icon: 'AddListIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 254,
@@ -44,7 +44,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'LISTADO DE PRECIOS',
 											root: true,
 											path: 'list/prices',
-											icon: 'AddListIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 256,
@@ -52,7 +52,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'RESPONSABLES AUTORIZACIÓN',
 											root: true,
 											path: 'wholesale/autorizathion-responsibles',
-											icon: 'CheckCircleIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 260,
@@ -60,7 +60,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'GESTION ITEMS TIPO B',
 											root: true,
 											path: 'wholesale/item-serial-obsolescence',
-											icon: 'PromoIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 144,
@@ -68,7 +68,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'GESTIÓN DE VENDEDORES',
 											root: true,
 											path: 'wholesale/sellers-management',
-											icon: 'ColaboradoreIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 136,
@@ -76,7 +76,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'GESTIÓN DE PROVEEDORES',
 											root: true,
 											path: 'core/suppliers/list',
-											icon: 'ListIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 164,
@@ -84,7 +84,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'GESTIÓN DE ITEMS',
 											root: true,
 											path: 'wholesale/items/lph',
-											icon: 'AddToCartIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 189,
@@ -92,7 +92,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CLASES',
 											root: true,
 											path: 'inventory/classes',
-											icon: 'WalletIcon2',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 188,
@@ -100,7 +100,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'MARCAS',
 											root: true,
 											path: 'inventory/brands',
-											icon: 'CouponIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 249,
@@ -108,7 +108,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'PROMOCIONES DE MARCA',
 											root: true,
 											path: 'promotions/brands/list',
-											icon: 'PigIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 277,
@@ -116,7 +116,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREACION DE CLIENTES LINEAS MAYORISTAS',
 											root: false,
 											path: 'wholesale/customers-management/create',
-											icon: 'AddProductIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 278,
@@ -124,7 +124,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREACION DE ITEMS LINEAS MAYORISTAS',
 											root: false,
 											path: 'wholesale/items/lph/create',
-											icon: 'AddProductIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 283,
@@ -132,7 +132,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREAR LISTA DE PRECIOS',
 											root: false,
 											path: 'list/prices/create',
-											icon: 'PresupuestoIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 318,
@@ -140,7 +140,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREAR PROVEEDOR',
 											root: false,
 											path: 'core/suppliers/list/create',
-											icon: 'AddProductIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 320,
@@ -148,7 +148,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'ACTUALIZACION DE CLIENTES',
 											root: false,
 											path: 'wholesale/customers-management/update',
-											icon: 'User2Icon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 321,
@@ -156,7 +156,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'EDITAR PROVEEDOR',
 											root: false,
 											path: 'core/suppliers/list/update',
-											icon: 'EditIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 363,
@@ -164,7 +164,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREAR VENDEDORES LPH',
 											root: false,
 											path: 'wholesale/sellers-management/create',
-											icon: 'ActiveNotificationIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 364,
@@ -172,7 +172,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'EDITAR VENDEDOR LPH',
 											root: false,
 											path: 'wholesale/sellers-management/update',
-											icon: 'EditIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 140,
@@ -180,7 +180,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'TRANSPORTISTAS',
 											root: true,
 											path: 'wholesale/carriers-management',
-											icon: 'IconCamion',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 273,
@@ -188,19 +188,19 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'ACTUALIZACION DE ITEMS LPH',
 											root: false,
 											path: 'wholesale/items/lph/update',
-											icon: 'AddListIcon',
+											icon: 'MenuIcon',
 										},
 									],
 								},
 								{
 									id: 60,
 									name: 'COMPRAS',
-									icon: 'AddToCartIcon',
+									icon: 'MenuIcon',
 									groups: [
 										{
 											id: 24,
 											name: 'CONSIGNACIÓN',
-											icon: 'WarehouseStock',
+											icon: 'MenuIcon',
 											groups: [],
 											programs: [
 												{
@@ -209,7 +209,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 													name: 'COMPRAS CONSIGNACIONES',
 													root: true,
 													path: 'wholesale/purchase-consignments/list',
-													icon: 'WithoutInformationIcon',
+													icon: 'MenuIcon',
 												},
 												{
 													id: 374,
@@ -217,7 +217,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 													name: 'CREAR COMPRA CONSIGNACION',
 													root: false,
 													path: 'wholesale/purchase-consignments/create',
-													icon: 'CashbackIcon',
+													icon: 'MenuIcon',
 												},
 												{
 													id: 377,
@@ -225,7 +225,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 													name: 'CONSIGNACION PROVEEDOR',
 													root: true,
 													path: 'wholesale/purchase-supplier-consignments/list',
-													icon: 'WarehouseStock',
+													icon: 'MenuIcon',
 												},
 												{
 													id: 378,
@@ -233,7 +233,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 													name: 'CREACION CONSIGNACION PROVEEDOR',
 													root: false,
 													path: 'wholesale/purchase-supplier-consignments/create',
-													icon: 'AddToCartIcon',
+													icon: 'MenuIcon',
 												},
 												{
 													id: 380,
@@ -241,7 +241,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 													name: 'ACTUALIZAR CONSIGNACION PROVEEDOR',
 													root: false,
 													path: 'wholesale/purchase-supplier-consignments/update',
-													icon: 'EditIcon',
+													icon: 'MenuIcon',
 												},
 											],
 										},
@@ -253,7 +253,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'AUTORIZACIONES',
 											root: true,
 											path: 'purchase-authorization/list',
-											icon: 'LockIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 252,
@@ -261,7 +261,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'FORMAS DE PAGO',
 											root: true,
 											path: 'payment-method/list',
-											icon: 'TreasuryBlackIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 282,
@@ -269,7 +269,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREACION DE ORDEN DE COMPRA',
 											root: false,
 											path: 'purchases-orders/create',
-											icon: 'CartIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 294,
@@ -277,7 +277,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'ACTUALIZAR ORDEN DE COMPRA',
 											root: false,
 											path: 'purchases-orders/update',
-											icon: 'InvoiceIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 309,
@@ -285,7 +285,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREAR COMPRAS CRUCE DE INVENTARIO',
 											root: true,
 											path: 'wholesale/purchase/invoice-receipts/create',
-											icon: 'AddListIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 347,
@@ -293,7 +293,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'ORDENES DE COMPRA',
 											root: true,
 											path: 'purchases-orders/list',
-											icon: 'AddToCartIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 365,
@@ -301,7 +301,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'COMPRAS',
 											root: true,
 											path: 'wholesale/purchase/invoice-receipts/list',
-											icon: 'AddListIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 385,
@@ -309,14 +309,14 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREACION NOTA DE CREDITO LPH DEVOLUCION',
 											root: false,
 											path: 'wholesale/purchase/credit-note/return/create',
-											icon: 'AddListIcon',
+											icon: 'MenuIcon',
 										},
 									],
 								},
 								{
 									id: 69,
 									name: 'PROFORMAS',
-									icon: 'OrderIcon',
+									icon: 'MenuIcon',
 									groups: [],
 									programs: [
 										{
@@ -325,7 +325,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'ACTUALIZACION PROFORMAS',
 											root: false,
 											path: 'wholesale/proforma/update',
-											icon: 'OrdernarIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 263,
@@ -333,7 +333,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREAR PROFORMA LINEA MAYORISTA',
 											root: false,
 											path: 'wholesale/proforma/create',
-											icon: 'AddProductIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 275,
@@ -341,7 +341,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'AUTORIZACIONES',
 											root: true,
 											path: 'wholesale/proforma-authorization/list',
-											icon: 'AddListIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 285,
@@ -349,7 +349,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'PREVISUALIZACION DE PROFORMA',
 											root: false,
 											path: 'wholesale/proforma/preview',
-											icon: 'EyeIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 286,
@@ -357,7 +357,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'AUTORIZACION Y PREVI DE PROFORMA',
 											root: false,
 											path: 'wholesale/proforma/preview-authorization',
-											icon: 'EyeIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 319,
@@ -365,7 +365,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'PREVIEW FACTURACION',
 											root: false,
 											path: 'wholesale/proforma/preview-invoice',
-											icon: 'AccountingOutlineIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 231,
@@ -373,14 +373,14 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'PROFORMAS',
 											root: true,
 											path: 'wholesale/proforma/list',
-											icon: 'ListIcon',
+											icon: 'MenuIcon',
 										},
 									],
 								},
 								{
 									id: 72,
 									name: 'INVENTARIO',
-									icon: 'AddListIcon',
+									icon: 'MenuIcon',
 									groups: [],
 									programs: [
 										{
@@ -389,7 +389,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'KARDEX',
 											root: true,
 											path: 'inventory/kardex',
-											icon: 'PackageIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 359,
@@ -397,7 +397,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'STOCK LINEAS MAYORISTAS',
 											root: true,
 											path: 'wholesale/inventory/stock-item',
-											icon: 'HouseholdIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 391,
@@ -405,14 +405,14 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'DESPACHOS DE BODEGA',
 											root: true,
 											path: 'wholesale/inventory/warehouse-dispatches',
-											icon: 'AddListIcon',
+											icon: 'MenuIcon',
 										},
 									],
 								},
 								{
 									id: 78,
 									name: 'VENTAS',
-									icon: 'AccountingOutlineIcon',
+									icon: 'MenuIcon',
 									groups: [],
 									programs: [
 										{
@@ -421,7 +421,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'FACTURACION',
 											root: true,
 											path: 'wholesale/invoices/list',
-											icon: 'AddListIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 393,
@@ -429,7 +429,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'DESPACHOS',
 											root: true,
 											path: 'wholesale/invoices/inventory/warehouse-dispatches',
-											icon: 'TransportistasIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 290,
@@ -437,14 +437,14 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'PREVISUALIZACION DE FACTURA',
 											root: false,
 											path: 'wholesale/invoices/preview',
-											icon: 'EyeIcon',
+											icon: 'MenuIcon',
 										},
 									],
 								},
 								{
 									id: 79,
 									name: 'PROCESOS',
-									icon: 'IconCamion',
+									icon: 'MenuIcon',
 									groups: [],
 									programs: [
 										{
@@ -453,7 +453,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'AUTORIZACIONES',
 											root: true,
 											path: 'processes/autorization-detail',
-											icon: 'AddListIcon',
+											icon: 'MenuIcon',
 										},
 									],
 								},
@@ -462,12 +462,12 @@ export const PERMISSIONS_MOCK: IPermissions = {
 						{
 							id: 40,
 							name: 'TESORERÍA',
-							icon: 'TreasuryOutlineIcon',
+							icon: 'MenuIcon',
 							submodules: [
 								{
 									id: 74,
 									name: 'TESORERIA',
-									icon: 'ShopIcon',
+									icon: 'MenuIcon',
 									groups: [],
 									programs: [
 										{
@@ -476,7 +476,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CONCILIACIÓN',
 											root: true,
 											path: 'treasury/banks/reconciliation/list',
-											icon: 'CashbackIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 261,
@@ -484,7 +484,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CAJA',
 											root: true,
 											path: 'treasury/cash-receipts/list',
-											icon: 'EmailIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 269,
@@ -492,7 +492,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREAR INGRESO CAJA',
 											root: false,
 											path: 'treasury/cash-receipts/list/create',
-											icon: 'AccountingBlackIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 268,
@@ -500,7 +500,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'ACTUALIZAR INGRESO CAJA',
 											root: true,
 											path: 'treasury/cash-receipts/update',
-											icon: 'AccountingBlackIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 279,
@@ -508,7 +508,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREAR REGISTRO RECONCILIACION',
 											root: false,
 											path: 'treasury/banks/reconciliation/create',
-											icon: 'AccountingBlackIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 280,
@@ -516,7 +516,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'LISTAR CUENTAS BANCARIAS',
 											root: true,
 											path: 'treasury/bank-accounts/list',
-											icon: 'AccountingBlackIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 284,
@@ -524,7 +524,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'EDITAR CUENTA BANCARIA',
 											root: false,
 											path: 'treasury/bank-accounts/update',
-											icon: 'AccountingBlackIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 289,
@@ -532,7 +532,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREAR TRANSFERENCIA CAJA CONCILIACION',
 											root: false,
 											path: 'treasury/banks/cash-register-transfer-reconciliation/create',
-											icon: 'AccountingOutlineIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 288,
@@ -540,7 +540,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'RECONCILIACIÓN DE TRANSFERENCIAS DE CAJA',
 											root: true,
 											path: 'treasury/banks/cash-register-transfer-reconciliation/list',
-											icon: 'AccountingBlackIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 293,
@@ -548,7 +548,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'ABONOS',
 											root: true,
 											path: 'treasury/abonos/mock',
-											icon: 'AddListIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 314,
@@ -556,7 +556,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'DEPOSITOS CAJA',
 											root: true,
 											path: 'treasury/cash-deposits',
-											icon: 'StoreIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 315,
@@ -564,7 +564,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREAR DEPOSITO CAJA ',
 											root: false,
 											path: 'treasury/cash-deposits/create',
-											icon: 'AddListIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 317,
@@ -572,7 +572,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'EDITAR DEPOSITO CAJA',
 											root: false,
 											path: 'treasury/cash-deposits/update',
-											icon: 'AddProductIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 324,
@@ -580,7 +580,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CIERRE DE CAJA',
 											root: true,
 											path: 'treasury/cash-closures/list',
-											icon: 'FilterIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 325,
@@ -588,7 +588,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREAR CIERRE DE CAJA',
 											root: false,
 											path: 'treasury/cash-closures/create',
-											icon: 'AccountingBlackIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 326,
@@ -596,7 +596,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'EDITAR CIERRE DE CAJA',
 											root: false,
 											path: 'treasury/cash-closures/update',
-											icon: 'AccountingBlackIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 398,
@@ -604,7 +604,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'IMPRIMIR CHEQUE',
 											root: true,
 											path: 'treasury/check-print',
-											icon: 'EmailIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 259,
@@ -612,7 +612,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'INSTITUCIONES FINANCIERAS',
 											root: true,
 											path: 'treasury/financial-institutions',
-											icon: 'LphBlackIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 270,
@@ -620,7 +620,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREAR INSTITUCION FINANCIERA',
 											root: false,
 											path: 'treasury/financial-institutions/create',
-											icon: 'AccountingBlackIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 281,
@@ -628,7 +628,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREAR CUENTA DE BANCO',
 											root: false,
 											path: 'treasury/bank-accounts/create',
-											icon: 'AccountingBlackIcon',
+											icon: 'MenuIcon',
 										},
 									],
 								},
@@ -637,12 +637,12 @@ export const PERMISSIONS_MOCK: IPermissions = {
 						{
 							id: 50,
 							name: 'VEHÍCULOS',
-							icon: 'VehicleOutlineIcon',
+							icon: 'MenuIcon',
 							submodules: [
 								{
 									id: 90,
 									name: 'MANTENIMIENTOS',
-									icon: 'SettingsIcon',
+									icon: 'MenuIcon',
 									groups: [],
 									programs: [
 										{
@@ -651,7 +651,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'GESTIÓN DE VEHÍCULOS',
 											root: true,
 											path: 'vehicles/management',
-											icon: 'VehicleOutlineIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 902,
@@ -659,7 +659,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'ÓRDENES DE TALLER',
 											root: true,
 											path: 'vehicles/workshop-orders',
-											icon: 'MotorcyclesOutlineIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 903,
@@ -667,7 +667,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'REPUESTOS',
 											root: true,
 											path: 'vehicles/spare-parts',
-											icon: 'AddToCartIcon',
+											icon: 'MenuIcon',
 										},
 									],
 								},
@@ -676,12 +676,12 @@ export const PERMISSIONS_MOCK: IPermissions = {
 						{
 							id: 51,
 							name: 'MOTOS',
-							icon: 'MotorcyclesOutlineIcon',
+							icon: 'MenuIcon',
 							submodules: [
 								{
 									id: 91,
 									name: 'MANTENIMIENTOS',
-									icon: 'SettingsIcon',
+									icon: 'MenuIcon',
 									groups: [],
 									programs: [
 										{
@@ -690,7 +690,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'GESTIÓN DE MOTOS',
 											root: true,
 											path: 'motorcycles/management',
-											icon: 'MotorcyclesOutlineIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 912,
@@ -698,7 +698,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'ÓRDENES DE TALLER',
 											root: true,
 											path: 'motorcycles/workshop-orders',
-											icon: 'SettingsIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 913,
@@ -706,7 +706,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'REPUESTOS',
 											root: true,
 											path: 'motorcycles/spare-parts',
-											icon: 'AddToCartIcon',
+											icon: 'MenuIcon',
 										},
 									],
 								},
@@ -715,12 +715,12 @@ export const PERMISSIONS_MOCK: IPermissions = {
 						{
 							id: 52,
 							name: 'LOGÍSTICA',
-							icon: 'LogisticsOutlineIcon',
+							icon: 'MenuIcon',
 							submodules: [
 								{
 									id: 92,
 									name: 'OPERACIONES',
-									icon: 'IconCamion',
+									icon: 'MenuIcon',
 									groups: [],
 									programs: [
 										{
@@ -729,7 +729,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'GESTIÓN DE RUTAS',
 											root: true,
 											path: 'logistics/routes',
-											icon: 'LogisticsOutlineIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 922,
@@ -737,7 +737,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'DESPACHOS',
 											root: true,
 											path: 'logistics/dispatches',
-											icon: 'IconCamion',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 923,
@@ -745,7 +745,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'TRANSPORTISTAS',
 											root: true,
 											path: 'logistics/carriers',
-											icon: 'TransportistasIcon',
+											icon: 'MenuIcon',
 										},
 									],
 								},
@@ -754,12 +754,12 @@ export const PERMISSIONS_MOCK: IPermissions = {
 						{
 							id: 53,
 							name: 'IMPORTACIONES',
-							icon: 'ImportsOutlineIcon',
+							icon: 'MenuIcon',
 							submodules: [
 								{
 									id: 93,
 									name: 'OPERACIONES',
-									icon: 'ImportsOutlineIcon',
+									icon: 'MenuIcon',
 									groups: [],
 									programs: [
 										{
@@ -768,7 +768,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'GESTIÓN DE IMPORTACIONES',
 											root: true,
 											path: 'imports/management',
-											icon: 'ImportsOutlineIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 932,
@@ -776,7 +776,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'EMBARQUES',
 											root: true,
 											path: 'imports/shipments',
-											icon: 'IconCamion',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 933,
@@ -784,7 +784,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'DOCUMENTOS',
 											root: true,
 											path: 'imports/documents',
-											icon: 'AddListIcon',
+											icon: 'MenuIcon',
 										},
 									],
 								},
@@ -800,12 +800,12 @@ export const PERMISSIONS_MOCK: IPermissions = {
 						{
 							id: 30,
 							name: 'LINEA PARA EL HOGAR',
-							icon: 'LphOutlineIcon',
+							icon: 'MenuIcon',
 							submodules: [
 								{
 									id: 60,
 									name: 'COMPRAS',
-									icon: 'AddToCartIcon',
+									icon: 'MenuIcon',
 									groups: [],
 									programs: [
 										{
@@ -814,7 +814,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREACION NOTA DE CREDITO LPH DESCUENTO',
 											root: false,
 											path: 'wholesale/purchase/credit-note/discount/create',
-											icon: 'AddListIcon',
+											icon: 'MenuIcon',
 										},
 										{
 											id: 387,
@@ -822,7 +822,7 @@ export const PERMISSIONS_MOCK: IPermissions = {
 											name: 'CREACION NOTA DE CREDITO LPH PARCIAL',
 											root: false,
 											path: 'wholesale/purchase/credit-note/partial/create',
-											icon: 'AddListIcon',
+											icon: 'MenuIcon',
 										},
 									],
 								},
