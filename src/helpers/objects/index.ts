@@ -260,7 +260,7 @@ export const getAllMenuKeys = (items: TExtendedMenuItem[]): string[] => {
 
 export const dataFromLocalStorage = (key: ELocalStorageKeys) => {
 	try {
-		const item = localStorage.getItem(key);
+		const item = sessionStorage.getItem(key);
 		return item ? item : null;
 	} catch (e) {
 		console.error(`Error leyendo localStorage[${key}]:`, e);

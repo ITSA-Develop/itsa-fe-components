@@ -32,7 +32,7 @@ export const getStoredCollapsedSidebar = () => {
 };
 
 export const setStoredCollapsedSidebar = (collapsed: boolean) => {
-	localStorage.setItem(ELocalStorageKeys.collapsedSidebar, String(collapsed));
+	sessionStorage.setItem(ELocalStorageKeys.collapsedSidebar, String(collapsed));
 };
 export const getProgramActionsbyPath = (path: string, module: IModule): IProgramActions | undefined => {
 	if (!path || !module?.submodules?.length) {

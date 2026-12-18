@@ -62,7 +62,7 @@ const resetStore = () => {
 
 describe('useAppLayoutStore selection orchestration', () => {
 	beforeEach(() => {
-		localStorage.clear();
+		sessionStorage.clear();
 		resetStore();
 	});
 
@@ -153,7 +153,7 @@ describe('useAppLayoutStore selection orchestration', () => {
 
 describe('useAppLayoutSelectionPersistence', () => {
 	beforeEach(() => {
-		localStorage.clear();
+		sessionStorage.clear();
 		resetStore();
 	});
 
@@ -172,7 +172,7 @@ describe('useAppLayoutSelectionPersistence', () => {
 			useAppLayoutStore.getState().setPermissions(permissions);
 		});
 		renderHook(
-			() => useAppLayoutSelectionPersistence(companyOptions, false),
+			() => useAppLayoutSelectionPersistence(false),
 			{ wrapper },
 		);
 

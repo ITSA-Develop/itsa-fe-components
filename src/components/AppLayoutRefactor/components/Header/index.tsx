@@ -1,12 +1,10 @@
 import { HEADER_ENVIRONMENT_WATERMARK_LAYER_CLASSNAME, renderHeaderEnvironmentWatermark } from "@/helpers/environmentWatermark";
 import { useEnvironment } from "@/hooks/useEnvironment";
-import { DefaultOptionType } from "antd/es/select";
 import { HeaderOptions } from "./HeaderOptions";
 import { IProgram } from "@/interfaces";
 import { MenuProps } from "antd";
 
 export interface HeaderLayoutProps {
-	optionsCompany: DefaultOptionType[];
 	loadingAppLayout: boolean;
 	onCloseSession: () => void;
 	menuItemsNavigate: (program: IProgram) => void;
@@ -14,7 +12,6 @@ export interface HeaderLayoutProps {
 }
 
 export const HeaderLayout = ({
-	optionsCompany,
 	loadingAppLayout,
 	onCloseSession,
 	menuItemsNavigate,
@@ -32,7 +29,6 @@ export const HeaderLayout = ({
 				</div>
 			)}
 			<HeaderOptions 
-			optionsCompany={optionsCompany}
 			 loadingAppLayout={loadingAppLayout}
 			  onCloseSession={onCloseSession} 
 				menuItemsNavigate={menuItemsNavigate}

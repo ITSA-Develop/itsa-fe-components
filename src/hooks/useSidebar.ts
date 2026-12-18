@@ -17,7 +17,7 @@ export const useSidebarStore = create<SidebarStore>(set => ({
 	collapsed: false,
 	setCollapsed: collapsed => {
 		set({ collapsed });
-		localStorage.setItem(ELocalStorageKeys.collapsedSidebar, String(collapsed));
+		sessionStorage.setItem(ELocalStorageKeys.collapsedSidebar, String(collapsed));
 	},
 	searchTerm: '',
 	setSearchTerm: searchTerm => set({ searchTerm }),

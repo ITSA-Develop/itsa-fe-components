@@ -11,7 +11,6 @@ import {
 	useAppLayoutStore,
 	useAppLayoutSelectionPersistence,
 	useSidebarLayoutStore,
-	resolveCompany,
 	resolvePermissionSelection,
 } from '../components/AppLayoutRefactor/components/store';
 
@@ -19,7 +18,6 @@ export {
 	useAppLayoutStore,
 	useAppLayoutSelectionPersistence,
 	useSidebarLayoutStore,
-	resolveCompany,
 	resolvePermissionSelection,
 	useScrollStore,
 	useViewportStore,

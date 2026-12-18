@@ -32,17 +32,17 @@ export const ClearSpecificKey = () => {
 	const key = 'testKey';
 
 	// Para mostrar el efecto, almacenamos algo
-	localStorage.setItem(key, 'some value');
+	sessionStorage.setItem(key, 'some value');
 
 	return (
 		<div>
 			<p>
-				Antes de limpiar la clave "{key}": {localStorage.getItem(key)}
+				Antes de limpiar la clave "{key}": {sessionStorage.getItem(key)}
 			</p>
 			<button
 				onClick={() => {
 					clearLocalStorage(key);
-					alert(`Se eliminó la clave "${key}" de localStorage.`);
+					alert(`Se eliminó la clave "${key}" de sessionStorage.`);
 				}}
 			>
 				Eliminar clave "{key}"
@@ -54,8 +54,8 @@ export const ClearSpecificKey = () => {
 
 export const ClearAll = () => {
 	// Guardamos algunas claves para probar
-	localStorage.setItem('key1', 'value1');
-	localStorage.setItem('key2', 'value2');
+	sessionStorage.setItem('key1', 'value1');
+	sessionStorage.setItem('key2', 'value2');
 
 	return (
 		<div>
@@ -63,8 +63,8 @@ export const ClearAll = () => {
 			<pre>
 				{JSON.stringify(
 					{
-						key1: localStorage.getItem('key1'),
-						key2: localStorage.getItem('key2'),
+						key1: sessionStorage.getItem('key1'),
+						key2: sessionStorage.getItem('key2'),
 					},
 					null,
 					2,
@@ -74,7 +74,7 @@ export const ClearAll = () => {
 			<button
 				onClick={() => {
 					clearLocalStorage();
-					alert('Se limpió todo el localStorage.');
+					alert('Se limpió todo el sessionStorage.');
 				}}
 			>
 				Limpiar todo localStorage
