@@ -361,6 +361,10 @@ export interface IUserBusinessLine {
 	code: string;
 }
 
+export type IUserCompany = Omit<IUserBusinessLine, "id"> & {
+	id?: number;
+};
+
 export interface IUserInformation {
 	identification: string;
 	identificationType: string;
@@ -370,6 +374,7 @@ export interface IUserInformation {
 	email: string;
 	roles: IUserRole[];
 	userId: number;
+	companies: IUserCompany[];
 }
 export interface IProgramActions {
 	actions: IActions;

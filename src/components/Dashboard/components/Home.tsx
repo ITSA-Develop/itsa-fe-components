@@ -96,8 +96,8 @@ export const Home = ({ handleNavigateProgram }: IHomeProps) => {
 	};
 
 	const groups = (groups: ISubmodule[]) => {
-		return groups.map((group, idx) => {
-			const open = openGroupIds[currentSubmodule?.id as any]?.[group.id] ?? idx === 0;
+		return groups.map(group => {
+			const open = openGroupIds[currentSubmodule?.id as any]?.[group.id] ?? true;
 			const toggle = () => {
 				setOpenGroupIds(prev => ({
 					...prev,
@@ -252,7 +252,7 @@ export const Home = ({ handleNavigateProgram }: IHomeProps) => {
 				</div>
 			</div>
 
-			<div className="w-full border-t border-gray-200 flex-1 flex flex-col min-h-0">
+			<div className="w-auto border-t border-gray-200 flex-1 flex flex-col min-h-0">
 				<div className="mt-1.5 sm:mt-2 px-1 sm:px-0">{currentSubmodule && titlePopover(currentSubmodule)}</div>
 
 				<div className="flex-1 min-h-0 w-full pt-1.5 sm:pt-2 pb-1 sm:pb-2 overflow-y-auto">

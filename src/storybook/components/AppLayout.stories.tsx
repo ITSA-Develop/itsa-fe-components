@@ -24,20 +24,6 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 const defaultArgs: AppLayoutProps = {
-	optionsCompany: [
-		{
-			label: 'Empresa 1',
-			value: '1',
-		},
-		{
-			label: 'Empresa 2',
-			value: '2',
-		},
-		{
-			label: 'Empresa 3',
-			value: '3',
-		},
-	],
 	loadingAppLayout: false,
 	children: <div>Hello World</div>,
 	onCloseSession: () => {},
@@ -46,6 +32,7 @@ const defaultArgs: AppLayoutProps = {
 	},
 	userActions: { items: [] },
 	appVersion: '0.1.57',
+	currentPathKeyString: 'home',
 };
 
 const withPermissions = (Story: React.ComponentType) => {
@@ -76,6 +63,11 @@ const withPermissions = (Story: React.ComponentType) => {
 			identificationType: 'CC',
 			businessLines: [{ id: 1, name: 'Business Line 1', code: 'LPH' }],
 			picture: 'https://via.placeholder.com/150',
+			companies: [
+				{ name: 'IMPORTADORA TOMEBAMBA', code: '1' },
+				{ name: 'VENTUR', code: '2' },
+				{ name: 'Empresa demo 3', code: '3' },
+			],
 		};
 		setUserInformation(userInfo);
 	}, [setPermissions]);

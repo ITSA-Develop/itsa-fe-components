@@ -45,7 +45,7 @@ export const decryptData = (base64url: string, KEY_ENCRYPT: CryptoJS.lib.WordArr
 };
 
 export const decryptDataFromStorage = (key: string, KEY_ENCRYPT: CryptoJS.lib.WordArray): string | undefined => {
-    const storage = localStorage.getItem(key);
+    const storage = sessionStorage.getItem(key);
     if (storage) {
         return decryptData(storage, KEY_ENCRYPT);
     }
@@ -54,5 +54,5 @@ export const decryptDataFromStorage = (key: string, KEY_ENCRYPT: CryptoJS.lib.Wo
 
 export const setDataEncryptedInStorage = (key: string, value: string, KEY_ENCRYPT: CryptoJS.lib.WordArray): void => {
     const encrypted = encryptData(value, KEY_ENCRYPT);
-    localStorage.setItem(key, encrypted);
+    sessionStorage.setItem(key, encrypted);
 };

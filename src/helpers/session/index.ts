@@ -1,7 +1,7 @@
 export const clearLocalStorage = (key?: string): void => {
 	if (key) {
-		localStorage.removeItem(key);
+		sessionStorage.removeItem(key);
 	} else {
-		localStorage.clear();
+		sessionStorage.clear();
 	}
 };

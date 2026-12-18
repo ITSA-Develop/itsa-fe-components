@@ -121,7 +121,7 @@ describe('AppLayoutRefactor header selectors', () => {
 			{ label: 'Company 2', value: '2' },
 		];
 		useAppLayoutStore.getState().setCompanyOptions(options);
-		render(<ControlMultiCompanySelectorUI optionsCompany={options} loadingAppLayout={false} />);
+		render(<ControlMultiCompanySelectorUI loadingAppLayout={false} />);
 
 		fireEvent.change(firstSelector(), { target: { value: '2' } });
 

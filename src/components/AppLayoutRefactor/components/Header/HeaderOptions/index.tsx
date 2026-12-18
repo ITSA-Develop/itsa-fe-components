@@ -7,23 +7,21 @@ import { ControlMultiCompanySelectorUI } from './ControlMultiCompanySelectorUI.v
 import { ControlBusinessLineSelectorUI } from './ControlBusinessLineSelectorUI.view';
 import { ControlSubAgencySelectorUI } from './ControlSubAgencySelectorUI.view';
 import { ControlUserInformationUI } from './ControlUserInformationUI.view';
-import { DefaultOptionType } from 'antd/es/select';
 
 export interface IHeaderOptionsProps {
 	loadingAppLayout: boolean;
-	optionsCompany: DefaultOptionType[];
 	userActions: MenuProps;
 	onCloseSession: () => void;
 	notifications?: IItemNotification[];
 	menuItemsNavigate: (program: IProgram) => void;
 }
 
-export const HeaderOptions = ({ userActions, notifications, loadingAppLayout, optionsCompany, onCloseSession, menuItemsNavigate }: IHeaderOptionsProps) => {
+export const HeaderOptions = ({ userActions, notifications, loadingAppLayout, onCloseSession, menuItemsNavigate }: IHeaderOptionsProps) => {
 	const environment = useEnvironment();
 	return (
-		<div className="flex pl-2 pr-2 h-full min-h-0 min-w-0 flex-row items-center justify-between">
+		<div className="flex pl-2 pr-2 h-full min-h-0 min-w-0 flex-row items-center justify-between gap-2">
 			<ControlSidebarUI environment={environment} />
-			<ControlMultiCompanySelectorUI optionsCompany={optionsCompany} loadingAppLayout={loadingAppLayout} />
+			<ControlMultiCompanySelectorUI loadingAppLayout={loadingAppLayout} />
 			<div className="flex min-w-0 flex-row gap-1">
 				<div className="flex min-w-0 flex-row gap-1">
 					<ControlBusinessLineSelectorUI loadingAppLayout={loadingAppLayout} menuItemsNavigate={menuItemsNavigate} />

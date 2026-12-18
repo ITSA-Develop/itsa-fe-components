@@ -122,20 +122,20 @@ export const useAppLayoutStore = create<AppLayoutStore>((set, get) => ({
 		const state = get();
 		const currentCompany = state.companyOptionsReady
 			? resolveCompany(state.companyOptions, selection.companyValue)
-			: undefined;
+			: state.currentCompany;
 		const permissionSelection = state.permissions
 			? resolvePermissionSelection(state.permissions, selection)
-			: {};
+			: undefined;
 
 		set({
 			hydrated: true,
+			currentCompany,
 			selectionIds: {
 				...selection,
 				...(state.companyOptionsReady ? { companyValue: optionValue(currentCompany) } : {}),
-				...(state.permissions ? permissionIds(permissionSelection) : {}),
+				...(permissionSelection ? permissionIds(permissionSelection) : {}),
 			},
-			currentCompany,
-			...permissionSelection,
+			...(permissionSelection ?? {}),
 		});
 	},
 
@@ -165,13 +165,20 @@ export const useAppLayoutStore = create<AppLayoutStore>((set, get) => ({
 		}));
 	},
 
-	selectCompany: value => {
-		const currentCompany = resolveCompany(get().companyOptions, value);
+	selectCompany: (value: string) => {
+		const currentCompany = get().companyOptions.find(option => String(option.value) === value);
 		set(state => ({
 			currentCompany,
 			selectionIds: { ...state.selectionIds, companyValue: optionValue(currentCompany) },
 		}));
 	},
+	//  value => {
+	// 	const currentCompany = resolveCompany(get().companyOptions, value);
+	// 	set(state => ({
+	// 		currentCompany,
+	// 		selectionIds: { ...state.selectionIds, companyValue: optionValue(currentCompany) },
+	// 	}));
+	// },
 
 	selectSubAgency: (subAgencyId, agencyId) => {
 		const permissions = get().permissions;

@@ -46,6 +46,7 @@ const LayoutPreview = () => {
 			identificationType: 'CC',
 			businessLines: [{ id: 1, name: 'Línea demo', code: 'LPH' }],
 			picture: '',
+			companies: [{ name: 'Empresa demo 1', code: '1' }],
 		};
 		setUserInformation(userInfo);
 	}, [setPermissions, setUserInformation]);

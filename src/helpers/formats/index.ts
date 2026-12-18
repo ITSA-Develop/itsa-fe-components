@@ -84,7 +84,7 @@ export const getLabelFromValue = (value: number | string, options: TInputOptions
 
 // export function getNumberFromStorage(key: string, defaultValue = 0): number {
 // 	try {
-// 		const raw = localStorage.getItem(key);
+// 		const raw = sessionStorage.getItem(key);
 // 		if (!raw) return defaultValue;
 
 // 		const num = Number(raw);
@@ -96,7 +96,7 @@ export const getLabelFromValue = (value: number | string, options: TInputOptions
 
 export function getStringFromStorage(key: string, defaultValue = ''): string {
 	try {
-		const raw = localStorage.getItem(key);
+		const raw = sessionStorage.getItem(key);
 		return raw ?? defaultValue;
 	} catch {
 		return defaultValue;

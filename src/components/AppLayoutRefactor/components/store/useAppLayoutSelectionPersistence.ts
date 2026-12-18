@@ -1,6 +1,5 @@
 import { ELocalStorageKeys } from '@/enums';
 import { useEncrypt } from '@/hooks';
-import { DefaultOptionType } from 'antd/es/select';
 import { useEffect, useRef, useState } from 'react';
 import { StoredAppLayoutSelection, useAppLayoutStore } from './useAppLayoutStore';
 
@@ -12,10 +11,10 @@ const parseStoredId = (value?: string): number | undefined => {
 };
 
 export const useAppLayoutSelectionPersistence = (
-	optionsCompany: DefaultOptionType[],
 	loadingAppLayout: boolean,
 	// appNavigate: () => void,
 ) => {
+	const companyOptions = useAppLayoutStore(state => state.companyOptions);
 	const { getDecryptDataFromStorage, setEncryptedDataInStorage } = useEncrypt();
 	const hydrateSelection = useAppLayoutStore(state => state.hydrateSelection);
 	const setCompanyOptions = useAppLayoutStore(state => state.setCompanyOptions);
@@ -27,15 +26,15 @@ export const useAppLayoutSelectionPersistence = (
 	const initialNavigationDone = useRef(false);
 
 	useEffect(() => {
-		setCompanyOptions(optionsCompany, !loadingAppLayout);
-	}, [loadingAppLayout, optionsCompany, setCompanyOptions]);
+		setCompanyOptions(companyOptions, !loadingAppLayout);
+	}, [loadingAppLayout, companyOptions, setCompanyOptions]);
 
 	useEffect(() => {
 		const read = (key: ELocalStorageKeys): string | undefined => {
 			try {
 				return getDecryptDataFromStorage(key);
 			} catch {
-				localStorage.removeItem(key);
+				sessionStorage.removeItem(key);
 				return undefined;
 			}
 		};
@@ -56,7 +55,7 @@ export const useAppLayoutSelectionPersistence = (
 
 		const persist = (key: ELocalStorageKeys, value?: string | number) => {
 			if (value === undefined) {
-				localStorage.removeItem(key);
+				sessionStorage.removeItem(key);
 				return;
 			}
 			setEncryptedDataInStorage(key, String(value));
@@ -96,5 +95,5 @@ export const useAppLayoutSelectionPersistence = (
 		initialNavigationDone.current = true;
 		//navegar al home
 		// window.location.href = '/';
-	}, [loadingAppLayout, module, permissions, storageReady]);
+	}, [loadingAppLayout, module, permissions]);
 };

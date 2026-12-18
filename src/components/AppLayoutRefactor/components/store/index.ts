@@ -1,6 +1,5 @@
 export {
 	useAppLayoutStore,
-	resolveCompany,
 	resolvePermissionSelection,
 } from './useAppLayoutStore';
 export type {
